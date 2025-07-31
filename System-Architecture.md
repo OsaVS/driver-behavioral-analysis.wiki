@@ -15,3 +15,37 @@
 - **Cloud databases:** Storage and analytics
 - **Web dashboards:** Visualizations
 
+## Hardware Components
+
+| Component            | Role                                             |
+| -------------------- | ------------------------------------------------ |
+| **ESP32-WROOM-32**   | MCU for processing, WiFi, Bluetooth connectivity |
+| **TJA1050**          | CAN transceiver for OBD-II/CAN bus communication |
+| **OBD-II Port**      | Data interface with vehicle ECUs                 |
+| **Optional Add-ons** | GPS, inertial sensors (for advanced analytics)   |
+| **SD Card Module**   | Storing data when WiFi is not connected          |
+### Hardware Integration
+
+-  **TJA1050 Connections:**
+    - CAN_H (OBD-II pin 6) ↔ TJA1050 CANH   
+    - CAN_L (OBD-II pin 14) ↔ TJA1050 CANL    
+    - TJA1050 RX/TX ↔ ESP32 UART/CAN GPIO    
+    - Power: ESP32 (3.3V), TJA1050 (5V)    
+    
+- **ESP32 Connectivity:** WiFi for MQTT
+- **SD Card Module:** 
+	- Connectivity: SPI
+	- Power: ESP32 (3.3V)
+
+## Software Architecture Overview
+
+### Embedded Software (ESP32-WROOM-32)
+
+- **CAN Communication**: Using ESP32 CAN controller to talk to TJA1050 and manage OBD-II PID queries (ISO 15765-4)
+- **Data Processing:** Local preprocessing, event detection, and data validation
+- **MQTT Client:** Publish structured data (JSON) to MQTT broker
+- **Power:** Have to cutoff vehicle battery when it's not running
+ 
+### MQTT Communication
+- **Broker:** Cloud hosted (Mosquitto)
+- **Security:** TLS/SASL over MQTT for encrypted and authenticated data
