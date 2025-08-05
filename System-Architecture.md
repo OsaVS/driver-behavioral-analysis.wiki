@@ -2,6 +2,9 @@
 
 <img alt="Blank diagram - Page 1 (1)" src="https://github.com/user-attachments/assets/289b2a48-5e27-4ea7-adf1-4a32e0f2994c" />
 
+<img width="1179" height="628" alt="Screenshot 2025-08-05 085207" src="https://github.com/user-attachments/assets/4bc4fa83-63eb-4b18-a31a-e2b5181dc98c" />
+
+
 ## System Architecture Overview
 ### Vehicle Level
 - **Components:** ESP32-WROOM-32, TJA1050 CAN transceiver, SD module
