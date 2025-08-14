@@ -49,6 +49,7 @@
 - **MQTT Client:** Publish structured data (JSON) to MQTT broker
 - **Power:** Have to cutoff vehicle battery when it's not running
 - **Time:** NTP(Network Time Protocol) - used to synch time
+- **Libraries:** esp32_obd2 _(provide a platform to interpret data received from obd-II and request data)_, esp32_can _(base library used for esp32_obd2)_
  
 ### MQTT Communication
 - **Security:** TLS/SASL over MQTT for encrypted and authenticated data -
