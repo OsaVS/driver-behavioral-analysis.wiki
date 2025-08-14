@@ -1,5 +1,5 @@
 ### Data Collection
-- Data is retrieved from OBD-II port through request sent to the vehicle ECU
+- Data is retrieved from OBD-II port through requests sent to the vehicle ECU
 
 #### Data retrieved
 - Engine RPM (0x0C)
