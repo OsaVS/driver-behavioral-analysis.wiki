@@ -28,7 +28,7 @@ This project analyzes driver habits by collecting real-time data from a vehicle'
   - Setup the basic functionalities related to the microcontroller. Create logic to request data and collect the response, format the data according to the data structure which is defined previously
 
 #### Week 5 - 6:
-  - connect to the vehicle OBD-II port, initial testing
+  - connect to the vehicle OBD-II port, simulation, initial testing
   - Possibly use a software like SaavyCAN to check data requests and responses received from the ECU
 
 #### Week 6 - 7:
