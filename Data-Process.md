@@ -1,3 +1,12 @@
+### Data Collection
+- Data is retrieved from OBD-II port through request sent to the vehicle ECU
+
+#### Data retrieved
+- Engine RPM (0x0C)
+- Vehicle Speed (0x0D)
+- Throttle Position (0x11)
+- Engine Coolant Temperature (0x67)
+reference:[OBD-II_PID](https://en.wikipedia.org/wiki/OBD-II_PIDs#CAN_(11-bit)_bus_format)
 ### Data format
 
 - Data retrieved from the OBD-II port are collected for an instance and formatted using JSON
