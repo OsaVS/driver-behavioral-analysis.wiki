@@ -19,3 +19,10 @@ This project analyzes driver habits by collecting real-time data from a vehicle'
   - OBD-II port analysis
   - System architecture
   - Technologies and tools
+
+#### Week 3 - 4:
+  - Define data structure for each record
+  - Hardware components that is going to be used, Clarify libraries that can be used
+
+#### Week 4 - 5:
+  - Setup the basic functionalities related to the microcontroller. Create logic to request data and collect the response, format the data according to the data structure which is defined previously
