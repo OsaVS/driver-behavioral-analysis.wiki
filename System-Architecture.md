@@ -56,3 +56,6 @@
 _Security is important because data retrieved from the OBDII port can be sensitive._
 - **Broker:** Mosquitto - 
 _A fully open-source and a lightweight MQTT broker, which can be easy to setup. Throughout and number of connections are not limited. Supports basic TLS and authentication. Google Cloud Platform will be use to host this broker._
+- **Topic format:** `vehicle/<vehicleID>/` 
+Data is published in JSON format, in which for a timestamp data retrieved from the OBD-II port.
+This topic structure is used for more scalability. Otherwise there could be at least 5 topics for one vehicle not going to scale well with the number of vehicles.
