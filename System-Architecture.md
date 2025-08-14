@@ -50,6 +50,7 @@
 - **Power:** Have to cutoff vehicle battery when it's not running
 - **Time:** NTP(Network Time Protocol) - used to synch time
 - **Libraries:** esp32_obd2 _(provide a platform to interpret data received from obd-II and request data)_, esp32_can _(base library used for esp32_obd2)_
+- **To be decided:** How to connect ESP32 to a given WiFi
  
 ### MQTT Communication
 - **Security:** TLS/SASL over MQTT for encrypted and authenticated data -
