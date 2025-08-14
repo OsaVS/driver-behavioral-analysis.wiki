@@ -48,9 +48,10 @@
 - **Data Processing:** Local preprocessing, event detection, and data validation
 - **MQTT Client:** Publish structured data (JSON) to MQTT broker
 - **Power:** Have to cutoff vehicle battery when it's not running
+- **Time:** NTP(Network Time Protocol) - used to synch time
  
 ### MQTT Communication
-- **Security:** TLS/SASL over MQTT for encrypted and authenticated data - 
+- **Security:** TLS/SASL over MQTT for encrypted and authenticated data -
 _Security is important because data retrieved from the OBDII port can be sensitive._
 - **Broker:** Mosquitto - 
 _A fully open-source and a lightweight MQTT broker, which can be easy to setup. Throughout and number of connections are not limited. Supports basic TLS and authentication. Google Cloud Platform will be use to host this broker._
