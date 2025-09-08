@@ -8,3 +8,4 @@
 
 ##### Objective
 - Read data communicated through vehicle CAN bus
+- Do simple data requests
