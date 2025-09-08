@@ -7,7 +7,9 @@
 - Throttle Position (0x11)
 - Engine Coolant Temperature (0x67)
 
-reference: [OBD-II_PIDs](https://en.wikipedia.org/wiki/OBD-II_PIDs#CAN_(11-bit)_bus_format)
+reference: 
+- [OBD-II_PIDs](https://en.wikipedia.org/wiki/OBD-II_PIDs#CAN_(11-bit)_bus_format)
+- Driver Behaviour Classification: A Research using OBD-II Data and Machine Learning Nur Farisya Aqilah Muhamad Fadzil1, Hilda Mohd Fadzir1. Hafizah Mansor1,*, Untung Rahardja2.
 
 Datasets: [OBD-II_DataSet_by_Cephas Barreto](https://www.kaggle.com/datasets/cephasax/obdii-ds3)
 
@@ -26,4 +28,43 @@ Datasets: [OBD-II_DataSet_by_Cephas Barreto](https://www.kaggle.com/datasets/cep
 ```
 
 ### Data Processing
-- Still to be finalized
+#### Dataset
+
+Source: exp1_14drivers_14cars_dailyRoutes.csv
+
+Size: ~60,000 rows × 33 columns
+
+Key features used:
+- ENGINE_LOAD
+- ENGINE_RPM
+- SPEED
+- THROTTLE_POS
+
+#### Steps Performed
+##### 1. Data Loading & Inspection
+- Loaded dataset with pandas
+- Checked structure and missing values (df.info())
+
+##### 2. Feature Selection
+- Chose core driving features: load, RPM, speed, throttle
+
+##### 3. Feature Engineering
+- Speed–RPM ratio = normalized speed / normalized RPM
+- Acceleration = change in speed over time
+
+##### 4. Data Cleaning
+- Replaced missing values with column means
+- Scaled values with StandardScaler
+
+##### 5. Clustering (Unsupervised Learning)
+- Applied K-Means (k=2)
+- Found two groups of drivers: Cluster 0 → Higher RPM & speed → Aggressive, Cluster 1 → Lower RPM & speed → Safe
+- Mapped clusters to driver_label (0 = Safe, 1 = Aggressive)
+
+##### 6. Classification (Supervised Learning)
+- Split dataset into training/testing (75/25)
+- Trained Decision Tree classifier on engineered features
+
+#### Current Results
+- K-Means successfully separated safe vs aggressive driving styles
+- Decision Tree provided initial supervised classification performance
