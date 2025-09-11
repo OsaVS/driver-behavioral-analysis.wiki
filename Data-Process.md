@@ -35,7 +35,6 @@ Datasets: [OBD-II_DataSet_by_Cephas Barreto](https://www.kaggle.com/datasets/cep
 
 Source: exp1_14drivers_14cars_dailyRoutes.csv
 
-Size: ~60,000 rows × 33 columns
 
 Key features used:
 - ENGINE_LOAD
